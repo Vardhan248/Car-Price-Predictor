@@ -1,0 +1,1 @@
+A machine learning project to predict the selling price of used cars based on key features like mileage, year, fuel type, transmission, and ownership details. The project is built using Python, Pandas, Scikit-learn, Streamlit, and NumPy and provides an easy-to-use web app for real-time predictions.
